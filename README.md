@@ -1,1 +1,1 @@
-# Python-codes.
+This repository contains basic Python programs demonstrating fundamental concepts such as variables, loops, conditionals, functions, and simple problem-solving exercises. It is designed to strengthen core programming logic and foundational coding skills.
